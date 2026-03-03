@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+<link rel="stylesheet" href="concoffee.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Contact Us</h1>
+</header>
+
+<nav>
+    <a href="coffee.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="coffeecontact.html">Contact</a>
+    <a href="coffee about.html">About</a>
+</nav>
+
+<section class="contact-info">
+    <p>Email: coffee@gmail.com</p>
+    <p>Phone: 9876543210</p>
+</section>
+
+<section class="booking-form">
+    <h2>Book Your Coffee</h2>
+
+    <form id="coffeeForm">
+
+        <label>Your Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Select Coffee</label>
+        <select id="coffeeSelect">
+            <option value="Espresso">Espresso</option>
+            <option value="Latte">Latte</option>
+            <option value="Cappuccino">Cappuccino</option>
+        </select>
+
+        <label>Quantity</label>
+        <input type="number" min="1" value="1">
+
+        <button type="submit">Book Coffee</button>
+    </form>
+
+    <h3>Add New Coffee</h3>
+
+    <input type="text" id="newCoffee" placeholder="Enter new coffee name">
+    <button onclick="addCoffee()">Add Coffee</button>
+
+</section>
+
+</body>
+</html>
